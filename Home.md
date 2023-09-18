@@ -2,4 +2,4 @@ Project Iterations
 
 ***
 
-Iteration 1 - Requirements
+* Iteration 1: Requirements
