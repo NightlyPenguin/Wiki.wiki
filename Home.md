@@ -1,7 +1,7 @@
-Software Engineering Course
+# Software Engineering Course
 
 ***
-Project Iterations:
+## Project Iterations:
 
 ***
-* Iteration 1: Requirements
+### * Iteration 1: Requirements
