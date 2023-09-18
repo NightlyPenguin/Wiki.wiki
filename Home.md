@@ -1,5 +1,1 @@
-# Software Engineering Course
-
-***
-## Project Iterations:
-### * Iteration 1: Requirements
+Welcome to the Barrios wiki Page!
